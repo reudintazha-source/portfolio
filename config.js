@@ -681,8 +681,19 @@ const SITE_CONFIG = {
          url: "https://drive.google.com/file/d/FILE_ID/view?usp=sharing"
               // link PDF sertifikat. Kosong = kartu tanpa tombol.
               // Boleh path di repo: "certificates/nama-file.pdf"
+         pdf: "https://drive.google.com/file/d/FILE_ID/view?usp=sharing"
+              // opsional: PDF langsung tampil di kartu (berwatermark, tanpa klik).
+              // Drive: Bagikan -> "Siapa saja yang memiliki link" -> Viewer, lalu
+              // di menu titik tiga (Share settings) MATIKAN "Viewers can download".
+         image: "https://drive.google.com/file/d/FILE_ID/view?usp=sharing"
+              // opsional: FOTO/SCREENSHOT dokumen (JPG/PNG), tampil sebagai
+              // pratinjau BERWATERMARK di kartu (sulit dipakai ulang orang lain).
+              // Untuk paklaring/dokumen sensitif: isi image saja, KOSONGKAN url.
        },
      ====================================================================== */
+  // Teks watermark yang menimpa pratinjau dokumen (image) di atas:
+  documentWatermark: "© Reudinta Zesha · Portfolio only",
+
   certificates: [
     {
       title: "CSCMP Supply Chain Foundations:The Essentials Professional Certificate",
@@ -698,6 +709,24 @@ const SITE_CONFIG = {
       description: "Business Analysis course with IIBA (Global association defines standards for the business analysis profession. It certifies individuals at all career stages and provides resources for teams, academics, and trainers)",
       url: "https://www.linkedin.com/learning/certificates/1fd5ab0f235eb0b007f44365b950766bf087e89f5bf419742a15ecea774889ed?trk=share_certificate"
     }
+
+    // ---- Contoh: sertifikat magang & paklaring (hapus // lalu isi) ----
+     ,{
+     title: "Sertifikat Magang – PT Garudafood Putra Putri Jaya Tbk",
+     issuer: "PT Garudafood Putra Putri Jaya Tbk",
+      date: "2025",
+      description: "Magang sebagai Distribution Development selama 6 bulan.",
+      pdf: "https://drive.google.com/file/d/19tjIkNj9ONjQwrZO3ftxT_4icujn2Pq5/view?usp=sharing",
+      url: "https://drive.google.com/file/d/19tjIkNj9ONjQwrZO3ftxT_4icujn2Pq5/view?usp=sharing"
+     },
+     {
+       title: "Paklaring – PT. Nusantara Ekspres Kilat (SPX Express)",
+       issuer: "PT. Nusantara Ekspres Kilat (SPX Express)",
+       date: "2026",
+       description: "Surat keterangan pengalaman kerja sebagai Inventory Analyst, dengan pengalaman dalam pengelolaan dan monitoring inventory serta aktivitas operasional.",
+       pdf: "https://drive.google.com/file/d/1DtJdwiPwu6atgghRz0sFdYcT2I0KSCji/view?usp=sharing",
+       url: " https://drive.google.com/file/d/1DtJdwiPwu6atgghRz0sFdYcT2I0KSCji/view?usp=sharing"
+    // }
   ],
 
 
