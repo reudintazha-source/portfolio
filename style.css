@@ -633,3 +633,12 @@ body.dark .skill-group-card{background:#1e293b;border-color:#334155}
 body.dark .skill-group-title{color:#f1f5f9}
 body.dark .skill-group-title i{color:#a5b4fc}
 body.dark .skill-group-list li{background:#312e81;color:#e0e7ff}
+
+/* ===== Dokumen terlindungi (sertifikat / paklaring) ===== */
+.cert-shot{position:relative;border-radius:1rem;overflow:hidden;border:1px solid #e5e7eb;background:#fff;
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.cert-shot img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover;object-position:top;pointer-events:none}
+.cert-wm{position:absolute;inset:0;background-image:var(--wm);background-repeat:repeat;pointer-events:none}
+@media print{.cert-shot{display:none!important}}
+.cert-pdf iframe{display:block;width:100%;height:380px;border:0}
+.cert-block-corner{position:absolute;top:0;right:0;width:64px;height:56px;background:transparent;z-index:2}
