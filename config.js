@@ -710,23 +710,24 @@ const SITE_CONFIG = {
       url: "https://www.linkedin.com/learning/certificates/1fd5ab0f235eb0b007f44365b950766bf087e89f5bf419742a15ecea774889ed?trk=share_certificate"
     }
 
-    // ---- Contoh: sertifikat magang & paklaring (hapus // lalu isi) ----
-     ,{
-     title: "Sertifikat Magang – PT Garudafood Putra Putri Jaya Tbk",
-     issuer: "PT Garudafood Putra Putri Jaya Tbk",
+    ,
+    // ---- Sertifikat magang & paklaring (PDF tampil langsung, berwatermark) ----
+    {
+      title: "Sertifikat Magang – PT Garudafood Putra Putri Jaya Tbk",
+      issuer: "PT Garudafood Putra Putri Jaya Tbk",
       date: "2025",
       description: "Magang sebagai Distribution Development selama 6 bulan.",
       pdf: "https://drive.google.com/file/d/19tjIkNj9ONjQwrZO3ftxT_4icujn2Pq5/view?usp=sharing",
-      url: "https://drive.google.com/file/d/19tjIkNj9ONjQwrZO3ftxT_4icujn2Pq5/view?usp=sharing"
-     },
-     {
-       title: "Paklaring – PT. Nusantara Ekspres Kilat (SPX Express)",
-       issuer: "PT. Nusantara Ekspres Kilat (SPX Express)",
-       date: "2026",
-       description: "Surat keterangan pengalaman kerja sebagai Inventory Analyst, dengan pengalaman dalam pengelolaan dan monitoring inventory serta aktivitas operasional.",
-       pdf: "https://drive.google.com/file/d/1DtJdwiPwu6atgghRz0sFdYcT2I0KSCji/view?usp=sharing",
-       url: " https://drive.google.com/file/d/1DtJdwiPwu6atgghRz0sFdYcT2I0KSCji/view?usp=sharing"
-    // }
+      url: ""
+    },
+    {
+      title: "Paklaring – PT. Nusantara Ekspres Kilat (SPX Express)",
+      issuer: "PT. Nusantara Ekspres Kilat (SPX Express)",
+      date: "2026",
+      description: "Surat keterangan pengalaman kerja sebagai Inventory Analyst, dengan pengalaman dalam pengelolaan dan monitoring inventory serta aktivitas operasional.",
+      pdf: "https://drive.google.com/file/d/1DtJdwiPwu6atgghRz0sFdYcT2I0KSCji/view?usp=sharing",
+      url: ""
+    }
   ],
 
 
