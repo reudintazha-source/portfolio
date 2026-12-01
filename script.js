@@ -759,6 +759,8 @@ document.addEventListener('DOMContentLoaded', () => {
   if (certSection && certContainer) {
     const certs = (cfg.certificates || []).filter(c => c && c.title && c.title.trim() !== '');
     if (certs.length) {
+      const wmSvg = (t) => "data:image/svg+xml;utf8," + encodeURIComponent(
+        `<svg xmlns='http://www.w3.org/2000/svg' width='260' height='140'><text x='50%' y='50%' text-anchor='middle' transform='rotate(-25 130 70)' font-family='Arial' font-size='15' font-weight='700' fill='rgba(15,23,42,.28)' stroke='rgba(255,255,255,.5)' stroke-width='.6'>${String(t).replace(/[<>&']/g,'')}</text></svg>`).replace(/'/g,'%27');
       certContainer.innerHTML = certs.map((c, i) => {
         const hasUrl = c.url && c.url.trim() !== '';
         const meta = [c.issuer, c.date].filter(v => v && String(v).trim() !== '').join(' · ');
@@ -774,6 +776,17 @@ document.addEventListener('DOMContentLoaded', () => {
               </div>
             </div>
             ${c.description && c.description.trim() !== '' ? `<p class="text-gray-600 text-sm leading-relaxed">${c.description}</p>` : ''}
+            ${c.image && c.image.trim() !== '' ? `
+              <div class="cert-shot" oncontextmenu="return false">
+                <img src="${imgUrl(c.image)}" alt="${esc(c.title)}" draggable="false" loading="lazy" referrerpolicy="no-referrer">
+                <span class="cert-wm" style="--wm:url('${wmSvg(cfg.documentWatermark || '© Reudinta Zesha · Portfolio only')}')"></span>
+              </div>` : ''}
+            ${c.pdf && c.pdf.trim() !== '' && toEmbedUrl(c.pdf) ? `
+              <div class="cert-shot cert-pdf" oncontextmenu="return false">
+                <iframe src="${toEmbedUrl(c.pdf)}" title="${esc(c.title)}" loading="lazy" referrerpolicy="no-referrer"></iframe>
+                <span class="cert-block-corner"></span>
+                <span class="cert-wm" style="--wm:url('${wmSvg(cfg.documentWatermark || '© Reudinta Zesha · Portfolio only')}')"></span>
+              </div>` : ''}
             ${hasUrl ? `
               <div class="pt-1">
                 <a href="${c.url}" target="_blank" rel="noopener" class="attachment-chip">
