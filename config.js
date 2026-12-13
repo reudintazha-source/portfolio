@@ -708,9 +708,28 @@ const SITE_CONFIG = {
       date: "October 2026",
       description: "Business Analysis course with IIBA (Global association defines standards for the business analysis profession. It certifies individuals at all career stages and provides resources for teams, academics, and trainers)",
       url: "https://www.linkedin.com/learning/certificates/1fd5ab0f235eb0b007f44365b950766bf087e89f5bf419742a15ecea774889ed?trk=share_certificate"
-    }
-
-    ,
+    },
+     {
+      title: "Advanced Excel for Automation",
+      issuer: "Linked learning",
+      date: "Desember 2026",
+      description: "Learn how to use Power Query and Power Pivot to easily automate data pipelines, and Macros to streamline repetitive tasks. Discover how to automate data transformation and modeling, enabling more efficient and insightful data analysis",
+      url: "https://drive.google.com/file/d/1Z4YsP4SXScpSgWFWRV8dmZQKO7Yf6bf9/view?usp=sharing"
+    },
+    {
+      title: "Intermediate SQL",
+      issuer: "Datacamp",
+      date: "March 2026",
+      description: "I strengthened my understanding of SQL concepts, including data filtering, aggregate functions, grouping, sorting, and writing cleaner queries.",
+      url: "https://drive.google.com/file/d/1P5M50GJwFtityDY2ht65zE85DdnW8-hp/view?usp=sharing"
+    },
+      {
+      title: "Data Visualization in Power BI",
+      issuer: "Datacamp",
+      date: "December 2026",
+      description: "Create Insightful Visualizations Power BI has extraordinary visuals that can be used in reports and dashboards. In this Power BI course, you’ll learn to create insightful visualizations through built-in and customized charts and conditional formatting",
+      url: "https://drive.google.com/file/d/1Zd5TNHqrsEXOxS2lwbUytLZNSgEK-w-N/view?usp=sharing"
+    },
     // ---- Sertifikat magang & paklaring (PDF tampil langsung, berwatermark) ----
     {
       title: "Sertifikat Magang – PT Garudafood Putra Putri Jaya Tbk",
